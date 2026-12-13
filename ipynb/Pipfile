@@ -4,7 +4,8 @@ url = "https://pypi.org/simple"
 verify_ssl = true
 
 [packages]
-rdkit-pypi = "~=2020.9.5.2"
+#rdkit-pypi = "~=2020.9.5.2"
+rdkit-pypi = "~=2021.3.1"
 numpy = "~=1.20.0"
 pandas = "*"
 tqdm = "*"
@@ -26,6 +27,7 @@ pyarrow = "*"
 mpi4py = "*"
 cython = "*"
 kaleido = "*"
+pillow = "<=8.0"
 
 [requires]
 python_version = "3.9"
